@@ -1,0 +1,53 @@
+:root {
+  font-family: 'DM Sans', 'Noto Sans Telugu', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: #233e30;
+  background: #faf8f2;
+  font-weight: 400;
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Noto Serif Telugu', serif;
+  --color-forest: #183d2e;
+  --color-cream: #faf8f2;
+  --color-gold: #d3ae69;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 94px;
+}
+
+body {
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #b68b49;
+  outline-offset: 4px;
+}
+
+::selection {
+  color: #fff;
+  background: #315b43;
+}
